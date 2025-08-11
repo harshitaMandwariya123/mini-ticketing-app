@@ -1,3 +1,15 @@
+
+# Mini Ticketing App
+
+A simple React + Vite app for creating, viewing, and searching support tickets using local state.
+
+## Setup
+
+```bash
+npm install
+npm run dev
+
+
 ## 1. Component Structure
 
 I broke the app into small, reusable components to keep logic and UI responsibilities separate. `TicketForm` handles creation, `SearchBar` handles filtering input, `TicketList` renders the filtered data, and `TicketItem` displays a single ticket. `TicketCounter` provides dynamic counts. This approach improves maintainability and clarity, and each component is reusable and testable in isolation.
